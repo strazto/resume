@@ -230,11 +230,11 @@
                 </h3>
 
               <ul class="list-unstyled detail-list">
-                   <li class="detail-item row" id="experience-5"itemprop="worksfor" itemscope itemtype="http://schema.org/Organization" >
+                   <li class="detail-item row" id="experience-4"itemprop="worksfor" itemscope itemtype="http://schema.org/Organization" >
                       <div class="col-sm-9 detail-item-content">
                         <div class="row no-gutters detail-item-heading">
                         <div class="col-xs-8 col-sm-12 detail-item-heading">
-                            <a class="anchor-link item-anchor" href="#experience-5">#</a>
+                            <a class="anchor-link item-anchor" href="#experience-4">#</a>
                             <h4 class="detail-item-heading">
                                       <strong itemprop="name">WBS Technology</strong>
                             </h4>
@@ -251,14 +251,16 @@
                                 Sydney, NSW
                             </p>
                         </div>
-                        </div><span class="detail-body" itemprop="description"><p>Full-stack development of <a href="https://plexus.net/">Plexus</a>, an IoT management platform, and business operations software, spanning frontend and backend engineering, cloud infrastructure, and product discovery using PostHog. The IoT platform serves tens of thousands of devices and processes over a million messages a day.</p></span>
+                        </div><span class="detail-body" itemprop="description"><p>Build <a href="https://plexus.net/">Plexus</a> with React, TypeScript, Kotlin and Spring Boot. The platform manages tens of thousands of IoT devices and processes over a million messages a day.</p></span>
                           <ul class="detail-highlights">
-                              <li><p>Built tools that let operators change settings, alerts and sensor reporting rules for thousands of IoT devices at once.</p></li>
+                              <li><p>Built a React interface for editing settings, alerts and sensor reporting rules across thousands of devices at once. Operators could see where settings differed and apply only the fields they changed.</p></li>
+                              <li><p>Profiled and optimised React rendering and query processing, cutting browser freezes from about 14 seconds to under a second when selecting 1,500 devices.</p></li>
+                              <li><p>Improved perceived responsiveness with progressive rendering, skeleton loading and optimistic updates, giving operators immediate feedback while data loaded and changes were saved.</p></li>
+                              <li><p>Implemented app-wide per-resource caching with TanStack Query and DataLoader-style batching.</p></li>
                               <li><p>Cut database time for a bulk device-settings lookup from 13 seconds to about 120 milliseconds.</p></li>
-                              <li><p>Developed end-to-end workflows for emergency-light testing and compliance reporting.</p></li>
-                              <li><p>Diagnose production issues across the IoT platform using Splunk logs and PostHog session replays. When customers saw devices marked offline, traced the fault to a change in how the backend decoded incoming messages and wrote the rollback that restored device reporting.</p></li>
-                              <li><p>Automated AWS provisioning for development environments across multiple applications using OpenTofu.</p></li>
-                              <li><p>Stopped back-to-back merges from interrupting production releases by queuing deployments in the IoT and commerce CI/CD pipelines. Repaired staging refreshes from production snapshots and gave engineers dedicated SQS queues to test IoT changes locally with live device traffic.</p></li>
+                              <li><p>Led the Node2Shell and eMudhra remediations across development, staging and production, deploying Node.js runtime and TLS certificate updates with zero downtime.</p></li>
+                              <li><p>Diagnosed production faults using Splunk and PostHog. Coordinated rollbacks and recovery checks.</p></li>
+                              <li><p>Automated AWS provisioning for development environments across multiple applications using Terraform.</p></li>
                           </ul>
                             <ul class="list-unstyled list-inline labels small">
                                 <li class="label label-keyword">React</li><li class="label label-keyword">TypeScript</li><li class="label label-keyword">Kotlin</li><li class="label label-keyword">Spring Boot</li><li class="label label-keyword">jOOQ</li><li class="label label-keyword">PostgreSQL</li><li class="label label-keyword">AWS</li><li class="label label-keyword">OpenTofu</li><li class="label label-keyword">CI/CD</li><li class="label label-keyword">PostHog</li><li class="label label-keyword">Splunk</li><li class="label label-keyword">IoT</li>
@@ -280,11 +282,11 @@
                               </span>
                       </div>
                     </li>
-                   <li class="detail-item row" id="experience-4"itemprop="worksfor" itemscope itemtype="http://schema.org/Organization" >
+                   <li class="detail-item row" id="experience-3"itemprop="worksfor" itemscope itemtype="http://schema.org/Organization" >
                       <div class="col-sm-9 detail-item-content">
                         <div class="row no-gutters detail-item-heading">
                         <div class="col-xs-8 col-sm-12 detail-item-heading">
-                            <a class="anchor-link item-anchor" href="#experience-4">#</a>
+                            <a class="anchor-link item-anchor" href="#experience-3">#</a>
                             <h4 class="detail-item-heading">
                                       <a href="https://logilica.com"  target="_blank" rel="noreferrer noopener" itemprop="url"><strong itemprop="name">Logilica</strong></a>
                             </h4>
@@ -301,18 +303,16 @@
                                 Sydney, NSW (Eora Country)
                             </p>
                         </div>
-                        </div><span class="detail-body" itemprop="description"><p>Full-stack product engineering and a Snyk Code engagement spanning static-analysis rules, developer tooling and application security.</p></span>
+                        </div><span class="detail-body" itemprop="description"><p>Built engineering analytics software with React, TypeScript, GraphQL and NoSQL, and worked on Snyk Code through a client engagement.</p></span>
                           <ul class="detail-highlights">
-                              <li><p>Built product features with React, TypeScript, GraphQL, NoSQL and PostgreSQL.</p></li>
+                              <li><p>Built a self-service API with embedded OpenAPI documentation so customers could query their engineering data. Used GitHub Actions to publish a metrics reference from documentation maintained alongside the data model.</p></li>
+                              <li><p>Built the Playwright end-to-end test infrastructure for Logilica, wrote tests with synthetic data, and automated environment setup and teardown for reliable runs in GitHub Actions.</p></li>
                               <li><p>Owned delivery of initial static-analysis rule support for Groovy, Objective-C and Rust in Snyk Code.</p></li>
                               <li><p>Provided production support for Snyk Code customers, advising on remediation and using reported findings to refine security models and update developer documentation.</p></li>
-                              <li><p>Built the Playwright end-to-end test infrastructure for Logilica, wrote tests with synthetic data, and automated environment setup and teardown for reliable runs in GitHub Actions.</p></li>
-                              <li><p>Gave customers direct access to engineering data through an API with embedded OpenAPI documentation. Built tooling for engineers to document metrics inline in Cube.js schemas and shipped those definitions as a self-service reference for customers writing their own queries.</p></li>
-                              <li><p>Developed and deployed kubernetes IaC stack to variety of environments including AWS + bare-metal</p></li>
-                              <li><p>Built tools to document and track which frameworks Snyk Code supports in each programming language.</p></li>
+                              <li><p>Worked on Logilica’s microservices on Amazon EKS and migrated the monitoring stack from Datadog to Prometheus and Grafana.</p></li>
                           </ul>
                             <ul class="list-unstyled list-inline labels small">
-                                <li class="label label-keyword">AWS</li><li class="label label-keyword">Apollo GraphQL</li><li class="label label-keyword">CI/CD</li><li class="label label-keyword">Cube.js</li><li class="label label-keyword">Docs-as-code</li><li class="label label-keyword">OpenAPI</li><li class="label label-keyword">SAST</li><li class="label label-keyword">graphql</li><li class="label label-keyword">kubernetes</li><li class="label label-keyword">nosql</li><li class="label label-keyword">react</li><li class="label label-keyword">typescript</li>
+                                <li class="label label-keyword">AWS</li><li class="label label-keyword">Apollo GraphQL</li><li class="label label-keyword">CI/CD</li><li class="label label-keyword">Cube.js</li><li class="label label-keyword">Docs-as-code</li><li class="label label-keyword">OpenAPI</li><li class="label label-keyword">SAST</li><li class="label label-keyword">Kubernetes</li><li class="label label-keyword">NoSQL</li><li class="label label-keyword">React</li><li class="label label-keyword">TypeScript</li>
                             </ul>
                       </div>
                       <div class="col-sm-3 detail-item-sidebar text-muted text-center hidden-xs">
@@ -331,11 +331,11 @@
                               </span>
                       </div>
                     </li>
-                   <li class="detail-item row" id="experience-3"itemprop="worksfor" itemscope itemtype="http://schema.org/Organization" >
+                   <li class="detail-item row" id="experience-2"itemprop="worksfor" itemscope itemtype="http://schema.org/Organization" >
                       <div class="col-sm-9 detail-item-content">
                         <div class="row no-gutters detail-item-heading">
                         <div class="col-xs-8 col-sm-12 detail-item-heading">
-                            <a class="anchor-link item-anchor" href="#experience-3">#</a>
+                            <a class="anchor-link item-anchor" href="#experience-2">#</a>
                             <h4 class="detail-item-heading">
                                       <strong itemprop="name">University of Sydney - Faculty of Medicine + NSW Health</strong>
                             </h4>
@@ -352,9 +352,9 @@
                                 Sydney, NSW (Eora Country)
                             </p>
                         </div>
-                        </div><span class="detail-body" itemprop="description"><p>Translating high-volume, routinely collected electronic medical records into high-value research data to improve patient outcomes</p></span>
+                        </div><span class="detail-body" itemprop="description"><p>Built R pipelines that turned routinely collected electronic medical records into datasets researchers could analyse.</p></span>
                           <ul class="detail-highlights">
-                              <li><p>Built highly scalable data pipeline + contributed to FOSS pipelining software for documenting &amp; monitoring pipeline</p></li>
+                              <li><p>Contributed to open-source tools for documenting and monitoring research pipelines.</p></li>
                               <li><p>Designed and built an ECG labelling app for cardiologists and reviewers, with a keyboard-first workflow for rapidly navigating records and classifying findings.</p></li>
                           </ul>
                             <ul class="list-unstyled list-inline labels small">
@@ -377,75 +377,29 @@
                               </span>
                       </div>
                     </li>
-                   <li class="detail-item row" id="experience-2"itemprop="worksfor" itemscope itemtype="http://schema.org/Organization" >
-                      <div class="col-sm-9 detail-item-content">
-                        <div class="row no-gutters detail-item-heading">
-                        <div class="col-xs-8 col-sm-12 detail-item-heading">
-                            <a class="anchor-link item-anchor" href="#experience-2">#</a>
-                            <h4 class="detail-item-heading">
-                                      <strong itemprop="name">University of NSW - Business School</strong>
-                            </h4>
-                            <h4 class="detail-item-subheading">Academic Tutor
-                            </h4>
-                        </div>
-                        <div class="col-xs-4 visible-xs-inline-block duration-inline"><div class="duration-inline small text-right">
-                                <span class="no-break">
-                                <time class="text-left" datetime="2021-08-01">Aug 2021</time>—<time datetime="2022-05-01">May 2022</time>
-                                </span>
-                                <span class="duration-counter small text-muted text-right"><i aria-hidden="true" class="icon-clock-o"></i>&nbsp;9 months</span>
-                            </div>
-                        <p class="text-muted small detail-item-subheading location-inline text-right">
-                                Sydney, NSW (Eora Country)
-                            </p>
-                        </div>
-                        </div>
-                          <ul class="detail-highlights">
-                              <li><p><a href="https://www.business.unsw.edu.au/degrees-courses/course-outlines/COMM1190">COMM1190</a>: Data, Insights and Decisions</p></li>
-                          </ul>
-                      </div>
-                      <div class="col-sm-3 detail-item-sidebar text-muted text-center hidden-xs">
-                              <p>
-                                <time datetime="2021-08-01">August 2021</time>
-                                <br>
-                                &nbsp;—&nbsp;
-                                <br>
-                                  <time datetime="2022-05-01">May 2022</time>
-                              </p>
-                              <p>
-                                <i aria-hidden="true" class="icon-clock-o icon-left"></i>&nbsp;9 months
-                              </p>
-                              <span class="text-muted">
-                                <span itemprop="name">Sydney, NSW (Eora Country)</span>
-                              </span>
-                      </div>
-                    </li>
                    <li class="detail-item row" id="experience-1"itemprop="worksfor" itemscope itemtype="http://schema.org/Organization" >
                       <div class="col-sm-9 detail-item-content">
                         <div class="row no-gutters detail-item-heading">
                         <div class="col-xs-8 col-sm-12 detail-item-heading">
                             <a class="anchor-link item-anchor" href="#experience-1">#</a>
                             <h4 class="detail-item-heading">
-                                      <strong itemprop="name">University of Sydney - School of Computer Science + Elec. Eng.</strong>
+                                      <strong itemprop="name">University of Sydney and UNSW Business School</strong>
                             </h4>
                             <h4 class="detail-item-subheading">Academic Tutor
                             </h4>
                         </div>
                         <div class="col-xs-4 visible-xs-inline-block duration-inline"><div class="duration-inline small text-right">
                                 <span class="no-break">
-                                <time class="text-left" datetime="2018-08-01">Aug 2018</time>—<time datetime="2021-12-01">Dec 2021</time>
+                                <time class="text-left" datetime="2018-08-01">Aug 2018</time>—<time datetime="2022-05-01">May 2022</time>
                                 </span>
-                                <span class="duration-counter small text-muted text-right"><i aria-hidden="true" class="icon-clock-o"></i>&nbsp;3 years</span>
+                                <span class="duration-counter small text-muted text-right"><i aria-hidden="true" class="icon-clock-o"></i>&nbsp;4 years</span>
                             </div>
-                        <p class="text-muted small detail-item-subheading location-inline text-right">
-                                Sydney, NSW (Eora Country)
-                            </p>
                         </div>
-                        </div>
+                        </div><span class="detail-body" itemprop="description"><p>Led weekly labs and tutorials, guided students through practical work and marked assignments and exams.</p></span>
                           <ul class="detail-highlights">
-                              <li><p><a href="https://www.sydney.edu.au/units/COMP2017">COMP2017</a>: Systems Programming, in C within *NIX, concurrency, data structures, memory safety.</p></li>
-                              <li><p><a href="https://www.sydney.edu.au/units/COMP2123">COMP2123</a>: Data Structure + Algos.</p></li>
-                              <li><p><a href="https://www.sydney.edu.au/units/INFO1110">INFO1110</a>: Intro to programming, OOP, specification breakdown, testcase design</p></li>
-                              <li><p><a href="https://www.sydney.edu.au/units/ELEC3607">ELEC3607</a>: Embedded Systems in C++ - Registry manipulation of ARM Cortex M3, ASM, debugging embedded</p></li>
+                              <li><p><strong>USYD</strong> · <a href="https://www.sydney.edu.au/units/COMP2017">COMP2017</a> Systems Programming · <a href="https://www.sydney.edu.au/units/COMP2123">COMP2123</a> Data Structures and Algorithms<br />
+                  <a href="https://www.sydney.edu.au/units/ELEC3607">ELEC3607</a> Embedded Systems · <a href="https://www.sydney.edu.au/units/INFO1110">INFO1110</a> Introduction to Programming</p></li>
+                              <li><p><strong>UNSW</strong> · <a href="https://www.handbook.unsw.edu.au/undergraduate/courses/2022/COMM1190">COMM1190</a> Data, Insights and Decisions</p></li>
                           </ul>
                       </div>
                       <div class="col-sm-3 detail-item-sidebar text-muted text-center hidden-xs">
@@ -454,14 +408,11 @@
                                 <br>
                                 &nbsp;—&nbsp;
                                 <br>
-                                  <time datetime="2021-12-01">December 2021</time>
+                                  <time datetime="2022-05-01">May 2022</time>
                               </p>
                               <p>
-                                <i aria-hidden="true" class="icon-clock-o icon-left"></i>&nbsp;3 years
+                                <i aria-hidden="true" class="icon-clock-o icon-left"></i>&nbsp;4 years
                               </p>
-                              <span class="text-muted">
-                                <span itemprop="name">Sydney, NSW (Eora Country)</span>
-                              </span>
                       </div>
                     </li>
               </ul>
@@ -500,123 +451,10 @@
                         <div class="col-sm-3 detail-item-sidebar text-muted text-center hidden-xs">
                         </div>
                       </li>
-                     <li class="detail-item row" id="project-3"itemprop="memberOf" itemscope itemtype="http://schema.org/Project" >
-                        <div class="col-sm-9 detail-item-content">
-                          <div class="row no-gutters detail-item-heading">
-                          <div class="col-xs-8 col-sm-12 detail-item-heading">
-                              <a class="anchor-link item-anchor" href="#project-3">#</a>
-                              <h4 class="detail-item-heading">
-                                        <a href="https://straz.to/mandrake/"  target="_blank" rel="noreferrer noopener" itemprop="url"><strong itemprop="name">matthewstrasiotto/mandrake</strong></a>
-                              </h4>
-                              <h4 class="detail-item-subheading">author 
-                              </h4>
-                          </div>
-                          <div class="col-xs-4 visible-xs-inline-block duration-inline"></div>
-                          </div><span class="detail-body" itemprop="description"><p><code>R</code> package that connects <code>code</code> <code>&lt;/&gt;</code> docs to <code>data</code> docs 📈 <a href="https://straz.to/mandrake/articles/mandrake.html#graph">demo</a></p></span>
-                            <ul class="detail-highlights">
-                                <li><p>Extends standard docstring tools to accomodate structured documentation of fields of input &amp; output data</p></li>
-                                <li><p>Structured data doc can be serialized, &amp; used in enriching directional acyclic graphs (DAGs) of pipeline</p></li>
-                                <li><p>Information about a given target (eg, command used to generate, links to functions used, documentation on target properties) in a pipeline can be discovered by clicking on that target in the network graph.</p></li>
-                            </ul>
-                              <ul class="list-unstyled list-inline labels small">
-                                  <li class="label label-keyword">R</li><li class="label label-keyword">js</li><li class="label label-keyword">reproducibility</li><li class="label label-keyword">UX</li><li class="label label-keyword">makefile</li><li class="label label-keyword">pipelining</li><li class="label label-keyword">disocverability</li><li class="label label-keyword">infrastructure</li>
-                              </ul>
-                        </div>
-                        <div class="col-sm-3 detail-item-sidebar text-muted text-center hidden-xs">
-                        </div>
-                      </li>
-                     <li class="detail-item row" id="project-2"itemprop="memberOf" itemscope itemtype="http://schema.org/Project" >
-                        <div class="col-sm-9 detail-item-content">
-                          <div class="row no-gutters detail-item-heading">
-                          <div class="col-xs-8 col-sm-12 detail-item-heading">
-                              <a class="anchor-link item-anchor" href="#project-2">#</a>
-                              <h4 class="detail-item-heading">
-                                        <a href="https://cronnit.com"  target="_blank" rel="noreferrer noopener" itemprop="url"><strong itemprop="name">cronnit.com</strong></a>
-                              </h4>
-                              <h4 class="detail-item-subheading">
-                              </h4>
-                          </div>
-                          <div class="col-xs-4 visible-xs-inline-block duration-inline"></div>
-                          </div><span class="detail-body" itemprop="description"><p>Significant contributions to open source web-app for scheduling reddit posts (Now closed source)</p></span>
-                            <ul class="detail-highlights">
-                                <li><p>Implement views for grouping posts according to content, as well as rapid templating workflows</p></li>
-                                <li><p>Work across full Symfony + Redbeans (ORM) + SQL stack to enrich UX</p></li>
-                                <li><p><a href="https://github.com/matthewstrasiotto/cronnit.us">Link to my fork</a></p></li>
-                            </ul>
-                              <ul class="list-unstyled list-inline labels small">
-                                  <li class="label label-keyword">html</li><li class="label label-keyword">js</li><li class="label label-keyword">ORM</li><li class="label label-keyword">Model View Controller</li><li class="label label-keyword">Model View Template</li><li class="label label-keyword">frontend</li><li class="label label-keyword">responsive design</li>
-                              </ul>
-                        </div>
-                        <div class="col-sm-3 detail-item-sidebar text-muted text-center hidden-xs">
-                        </div>
-                      </li>
-                     <li class="detail-item row" id="project-1"itemprop="memberOf" itemscope itemtype="http://schema.org/Project" >
-                        <div class="col-sm-9 detail-item-content">
-                          <div class="row no-gutters detail-item-heading">
-                          <div class="col-xs-8 col-sm-12 detail-item-heading">
-                              <a class="anchor-link item-anchor" href="#project-1">#</a>
-                              <h4 class="detail-item-heading">
-                                        <strong itemprop="name">Various FOSS Contributions</strong>
-                              </h4>
-                              <h4 class="detail-item-subheading">
-                              </h4>
-                          </div>
-                          <div class="col-xs-4 visible-xs-inline-block duration-inline"></div>
-                          </div><span class="detail-body" itemprop="description"><p>Misc contributions to various open source projects</p></span>
-                            <ul class="detail-highlights">
-                                <li><p>Go: <a href="https://github.com/elisescu/tty-share/commits?author=matthewstrasiotto">tty-share</a>, <a href="https://github.com/elisescu/tty-proxy">tty-proxy</a></p></li>
-                                <li><p>rust: <a href="https://github.com/nitnelave/lldap">lldap - lightweight, opinionated LDAP</a></p></li>
-                                <li><p>C# / Dotnet: <a href="https://github.com/a1xd/rawaccel">rawaccel - kernel mode mouse accel</a>, <a href="https://github.com/falahati/HeliosDisplayManagement">Helios Display Management</a>, <a href="https://github.com/matthewstrasiotto/videoduplicatefinder">maintainership of videoduplicatefinder</a> <img src="https://img.shields.io/github/stars/matthewstrasiotto/videoduplicatefinder?style=social" alt="GitHub Repo stars" />, <a href="https://github.com/9p4/jellyfin-plugin-sso">jellyfin-plugin-sso - OAuth for jellyfin media server</a>,</p></li>
-                                <li><p>R Packages: <a href="https://github.com/rstudio/rmarkdown">rmarkdown</a>, <a href="https://github.com/rstudio/htmltools">htmltools</a>, <a href="https://github.com/r-lib/pkgdown">pkgdown</a>, <a href="https://github.com/r-lib/downlit">downlit</a>, <a href="https://github.com/yihui/xaringan">xaringan - Rmarkdown presentation tool</a>, <a href="https://github.com/mschubert/clustermq">clustermq - HPC Array Scheduler</a>, <a href="https://github.com/rstudio/renv">renv - project env management</a>, <a href="https://github.com/ropensci/drake">drake - pipelining toolkit</a>, <a href="https://github.com/paulklemm/rvisidata">rvisidata</a></p></li>
-                                <li><p>js / frontend: <a href="https://github.com/yotamberk/timeline-plus">yotamberk/timeline-plus</a>, <a href="https://github.com/visjs/vis-timeline">vis-timeline</a></p></li>
-                                <li><p>Super random: <a href="https://github.com/christoomey/vim-tmux-navigator">vim-tmux-navigator - tmux plugin that integrates vim pane-switching</a>, <a href="https://github.com/SpaceVim/SpaceVim">SpaceVim - Community Vim Distribution</a>, <a href="https://github.com/matthewstrasiotto/myhr_helper">myhr_helper - UX userscript for USYD timesheet submission</a></p></li>
-                            </ul>
-                              <ul class="list-unstyled list-inline labels small">
-                                  <li class="label label-keyword">go</li><li class="label label-keyword">rust</li><li class="label label-keyword">dotnet</li><li class="label label-keyword">html</li><li class="label label-keyword">R</li><li class="label label-keyword">js</li><li class="label label-keyword">html</li>
-                              </ul>
-                        </div>
-                        <div class="col-sm-3 detail-item-sidebar text-muted text-center hidden-xs">
-                        </div>
-                      </li>
               </ul>
            </div>
 
 
-            <div class="detail" id="awards">
-                <h3 class="text-uppercase section-header">
-                    <a class="anchor-link text-muted" href="#awards">
-                        <i aria-hidden="true" class="icon-lg icon-trophy"></i> Awards
-              
-                    <span class="anchor-icon" aria-hidden="true"></span>
-                  </a>
-                </h3>
-
-              <ul class="list-unstyled detail-list">
-                     <li class="detail-item row" id="award-2"itemprop="award" itemscope >
-                        <div class="col-sm-9 detail-item-content">
-                          <div class="row no-gutters detail-item-heading">
-                          <div class="col-xs-8 col-sm-12 detail-item-heading">
-                              <a class="anchor-link item-anchor" href="#award-2">#</a>
-                              <h4 class="detail-item-heading">
-                                        <strong itemprop="name">Engineers Australia First Year Student Award</strong>
-                              </h4>
-                              <h4 class="detail-item-subheading">Griffith University
-                              </h4>
-                          </div>
-                          <div class="col-xs-4 visible-xs-inline-block duration-inline">    <div class="duration-inline small text-right">
-                                  <time datetime="2017-02-14">Feb 14, 2017</time>
-                              </div>
-                          </div>
-                          </div><span class="detail-body" itemprop="description"><p>'Outstanding performance in your studies' - Achieved <strong>highest aggregate grade</strong> of first year engineering cohort.</p></span>
-                        </div>
-                        <div class="col-sm-3 detail-item-sidebar text-muted text-center hidden-xs">
-                            <p>
-                              <time datetime="2017-02-14">Feb 14, 2017</time>
-                            </p>
-                        </div>
-                      </li>
-              </ul>
-            </div>
 
             <div class="detail" id="education">
                 <h3 class="text-uppercase section-header">
@@ -674,7 +512,9 @@
                                   Brisbane, QLD (Jagera and Turrbal Country)
                               </p>
                           </div>
-                          </div><span>GPA: 7.0 / 7.0 (HD)</span>
+                          </div><span>GPA: 7.0 / 7.0 (HD)</span><span class="detail-body" itemprop="description"><ul>
+                    <li>Engineers Australia First Year Student Award for the highest aggregate grade in the first-year engineering cohort.</li>
+                    </ul></span>
                         </div>
                         <div class="col-sm-3 detail-item-sidebar text-muted text-center hidden-xs">
                                 <p>
@@ -705,28 +545,15 @@
                 </h3>
 
               <ul class="list-unstyled grid-list">
-                    <li class="row detail-item" id="skill-5">
-                      <a class="anchor-link item-anchor" href="#skill-5">#</a>
-                      <div class="col-xs-12 detail-item-content row no-gutters">
-                        <div class="col-xs-3">
-                            <h4 class="label-list-title detail-item-heading">Webdev</h4>
-                        </div>
-                        <div class="col-xs-9 label-container">
-                              <ul class="list-inline labels small">
-                                <li class="label label-keyword">HTML</li><li class="label label-keyword">CSS</li><li class="label label-keyword">javascript</li><li class="label label-keyword">TypeScript</li><li class="label label-keyword">React</li><li class="label label-keyword">React Query</li><li class="label label-keyword">Vue.js</li><li class="label label-keyword">GraphQL</li><li class="label label-keyword">Apollo GraphQL</li><li class="label label-keyword">OpenAPI</li><li class="label label-keyword">Cube.js</li><li class="label label-keyword">Docs-as-code</li><li class="label label-keyword">webpack</li><li class="label label-keyword">bootstrap</li><li class="label label-keyword">PHP/Symfony</li><li class="label label-keyword">ORM</li>
-                              </ul>
-                        </div>
-                      </div>
-                    </li>
                     <li class="row detail-item" id="skill-4">
                       <a class="anchor-link item-anchor" href="#skill-4">#</a>
                       <div class="col-xs-12 detail-item-content row no-gutters">
                         <div class="col-xs-3">
-                            <h4 class="label-list-title detail-item-heading">Mobile</h4>
+                            <h4 class="label-list-title detail-item-heading">Frontend</h4>
                         </div>
                         <div class="col-xs-9 label-container">
                               <ul class="list-inline labels small">
-                                <li class="label label-keyword">Flutter</li><li class="label label-keyword">Dart</li><li class="label label-keyword">Swift</li><li class="label label-keyword">Objective-C</li>
+                                <li class="label label-keyword">TypeScript</li><li class="label label-keyword">JavaScript</li><li class="label label-keyword">React</li><li class="label label-keyword">TanStack Query (React Query)</li><li class="label label-keyword">HTML</li><li class="label label-keyword">CSS</li>
                               </ul>
                         </div>
                       </div>
@@ -735,11 +562,11 @@
                       <a class="anchor-link item-anchor" href="#skill-3">#</a>
                       <div class="col-xs-12 detail-item-content row no-gutters">
                         <div class="col-xs-3">
-                            <h4 class="label-list-title detail-item-heading">Backend / Native</h4>
+                            <h4 class="label-list-title detail-item-heading">Backend and data</h4>
                         </div>
                         <div class="col-xs-9 label-container">
                               <ul class="list-inline labels small">
-                                <li class="label label-keyword">.NET</li><li class="label label-keyword">C#</li><li class="label label-keyword">C</li><li class="label label-keyword">C++</li><li class="label label-keyword">Qt</li><li class="label label-keyword">python</li><li class="label label-keyword">R</li><li class="label label-keyword">java</li><li class="label label-keyword">Kotlin</li><li class="label label-keyword">Spring Boot</li><li class="label label-keyword">jOOQ</li><li class="label label-keyword">PostgreSQL</li><li class="label label-keyword">Go</li><li class="label label-keyword">Rust</li><li class="label label-keyword">Groovy</li><li class="label label-keyword">Node.js</li><li class="label label-keyword">GraphQL APIs</li><li class="label label-keyword">NoSQL</li>
+                                <li class="label label-keyword">Node.js</li><li class="label label-keyword">Kotlin</li><li class="label label-keyword">Spring Boot</li><li class="label label-keyword">GraphQL</li><li class="label label-keyword">OpenAPI</li><li class="label label-keyword">PostgreSQL</li><li class="label label-keyword">NoSQL</li><li class="label label-keyword">R</li>
                               </ul>
                         </div>
                       </div>
@@ -748,11 +575,11 @@
                       <a class="anchor-link item-anchor" href="#skill-2">#</a>
                       <div class="col-xs-12 detail-item-content row no-gutters">
                         <div class="col-xs-3">
-                            <h4 class="label-list-title detail-item-heading">Tooling</h4>
+                            <h4 class="label-list-title detail-item-heading">DevOps and testing</h4>
                         </div>
                         <div class="col-xs-9 label-container">
                               <ul class="list-inline labels small">
-                                <li class="label label-keyword">git</li><li class="label label-keyword">*nix environments</li><li class="label label-keyword">ssh/Remote Only</li><li class="label label-keyword">HPC</li><li class="label label-keyword">Shell Scripting</li><li class="label label-keyword">AWS</li><li class="label label-keyword">AWS SES</li><li class="label label-keyword">Docker</li><li class="label label-keyword">Kubernetes</li><li class="label label-keyword">Infrastructure as Code</li><li class="label label-keyword">OpenTofu</li><li class="label label-keyword">PostHog</li><li class="label label-keyword">CI/CD</li><li class="label label-keyword">OpenAPI</li><li class="label label-keyword">Docs-as-code</li><li class="label label-keyword">Cube.js</li><li class="label label-keyword">VS Code extension development</li><li class="label label-keyword">vagrant</li><li class="label label-keyword">Building/Debugging in Constrained Envs</li>
+                                <li class="label label-keyword">AWS</li><li class="label label-keyword">Docker</li><li class="label label-keyword">Kubernetes</li><li class="label label-keyword">OpenTofu</li><li class="label label-keyword">GitHub Actions</li><li class="label label-keyword">Playwright</li><li class="label label-keyword">Splunk</li><li class="label label-keyword">PostHog</li>
                               </ul>
                         </div>
                       </div>
@@ -761,11 +588,11 @@
                       <a class="anchor-link item-anchor" href="#skill-1">#</a>
                       <div class="col-xs-12 detail-item-content row no-gutters">
                         <div class="col-xs-3">
-                            <h4 class="label-list-title detail-item-heading">Application Security (AppSec)</h4>
+                            <h4 class="label-list-title detail-item-heading">Application security</h4>
                         </div>
                         <div class="col-xs-9 label-container">
                               <ul class="list-inline labels small">
-                                <li class="label label-keyword">Application security</li><li class="label label-keyword">Secure SDLC</li><li class="label label-keyword">Threat modeling</li><li class="label label-keyword">Secure code review</li><li class="label label-keyword">Static analysis</li><li class="label label-keyword">Taint analysis</li><li class="label label-keyword">Developer education</li><li class="label label-keyword">Vulnerability triage</li><li class="label label-keyword">Remediation guidance</li><li class="label label-keyword">CI/CD security gates</li><li class="label label-keyword">Dependency &amp; secrets scanning</li><li class="label label-keyword">Groovy (target)</li><li class="label label-keyword">Rust (target)</li><li class="label label-keyword">Objective-C (target)</li><li class="label label-keyword">Dart (target)</li><li class="label label-keyword">Java (target)</li><li class="label label-keyword">Go (target)</li><li class="label label-keyword">Python (target)</li><li class="label label-keyword">Swift (target)</li><li class="label label-keyword">C++ (target)</li>
+                                <li class="label label-keyword">Static analysis</li><li class="label label-keyword">Taint analysis</li><li class="label label-keyword">Vulnerability triage</li><li class="label label-keyword">Secure code review</li>
                               </ul>
                         </div>
                       </div>
