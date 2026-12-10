@@ -5,7 +5,8 @@
       "languages": true,
       "interests": true,
       "volunteer": true,
-      "references": true
+      "references": true,
+      "awards": true
     },
     "removed": {}
   },
@@ -45,14 +46,16 @@
       "location": "Sydney, NSW",
       "position": "Software Engineer",
       "startDate": "2026-01-07",
-      "summary": "Full-stack development of [Plexus](https://plexus.net/), an IoT management platform, and business operations software, spanning frontend and backend engineering, cloud infrastructure, and product discovery using PostHog. The IoT platform serves tens of thousands of devices and processes over a million messages a day.",
+      "summary": "Build [Plexus](https://plexus.net/) with React, TypeScript, Kotlin and Spring Boot. The platform manages tens of thousands of IoT devices and processes over a million messages a day.",
       "highlights": [
-        "Built tools that let operators change settings, alerts and sensor reporting rules for thousands of IoT devices at once.",
+        "Built a React interface for editing settings, alerts and sensor reporting rules across thousands of devices at once. Operators could see where settings differed and apply only the fields they changed.",
+        "Profiled and optimised React rendering and query processing, cutting browser freezes from about 14 seconds to under a second when selecting 1,500 devices.",
+        "Improved perceived responsiveness with progressive rendering, skeleton loading and optimistic updates, giving operators immediate feedback while data loaded and changes were saved.",
+        "Implemented app-wide per-resource caching with TanStack Query and DataLoader-style batching.",
         "Cut database time for a bulk device-settings lookup from 13 seconds to about 120 milliseconds.",
-        "Developed end-to-end workflows for emergency-light testing and compliance reporting.",
-        "Diagnose production issues across the IoT platform using Splunk logs and PostHog session replays. When customers saw devices marked offline, traced the fault to a change in how the backend decoded incoming messages and wrote the rollback that restored device reporting.",
-        "Automated AWS provisioning for development environments across multiple applications using OpenTofu.",
-        "Stopped back-to-back merges from interrupting production releases by queuing deployments in the IoT and commerce CI/CD pipelines. Repaired staging refreshes from production snapshots and gave engineers dedicated SQS queues to test IoT changes locally with live device traffic."
+        "Led the Node2Shell and eMudhra remediations across development, staging and production, deploying Node.js runtime and TLS certificate updates with zero downtime.",
+        "Diagnosed production faults using Splunk and PostHog. Coordinated rollbacks and recovery checks.",
+        "Automated AWS provisioning for development environments across multiple applications using Terraform."
       ],
       "keywords": [
         "React",
@@ -75,16 +78,14 @@
       "position": "Software Engineer",
       "startDate": "2022-06-01",
       "endDate": "2026-01-06",
-      "summary": "Full-stack product engineering and a Snyk Code engagement spanning static-analysis rules, developer tooling and application security.",
+      "summary": "Built engineering analytics software with React, TypeScript, GraphQL and NoSQL, and worked on Snyk Code through a client engagement.",
       "url": "https://logilica.com",
       "highlights": [
-        "Built product features with React, TypeScript, GraphQL, NoSQL and PostgreSQL.",
+        "Built a self-service API with embedded OpenAPI documentation so customers could query their engineering data. Used GitHub Actions to publish a metrics reference from documentation maintained alongside the data model.",
+        "Built the Playwright end-to-end test infrastructure for Logilica, wrote tests with synthetic data, and automated environment setup and teardown for reliable runs in GitHub Actions.",
         "Owned delivery of initial static-analysis rule support for Groovy, Objective-C and Rust in Snyk Code.",
         "Provided production support for Snyk Code customers, advising on remediation and using reported findings to refine security models and update developer documentation.",
-        "Built the Playwright end-to-end test infrastructure for Logilica, wrote tests with synthetic data, and automated environment setup and teardown for reliable runs in GitHub Actions.",
-        "Gave customers direct access to engineering data through an API with embedded OpenAPI documentation. Built tooling for engineers to document metrics inline in Cube.js schemas and shipped those definitions as a self-service reference for customers writing their own queries.",
-        "Developed and deployed kubernetes IaC stack to variety of environments including AWS + bare-metal",
-        "Built tools to document and track which frameworks Snyk Code supports in each programming language."
+        "Worked on Logilica’s microservices on Amazon EKS and migrated the monitoring stack from Datadog to Prometheus and Grafana."
       ],
       "keywords": [
         "AWS",
@@ -94,11 +95,10 @@
         "Docs-as-code",
         "OpenAPI",
         "SAST",
-        "graphql",
-        "kubernetes",
-        "nosql",
-        "react",
-        "typescript"
+        "Kubernetes",
+        "NoSQL",
+        "React",
+        "TypeScript"
       ]
     },
     {
@@ -107,9 +107,9 @@
       "position": "Software Engineer",
       "startDate": "2018-12-01",
       "endDate": "2021-07-01",
-      "summary": "Translating high-volume, routinely collected electronic medical records into high-value research data to improve patient outcomes",
+      "summary": "Built R pipelines that turned routinely collected electronic medical records into datasets researchers could analyse.",
       "highlights": [
-        "Built highly scalable data pipeline + contributed to FOSS pipelining software for documenting & monitoring pipeline",
+        "Contributed to open-source tools for documenting and monitoring research pipelines.",
         "Designed and built an ECG labelling app for cardiologists and reviewers, with a keyboard-first workflow for rapidly navigating records and classifying findings."
       ],
       "keywords": [
@@ -122,28 +122,14 @@
       ]
     },
     {
-      "company": "University of NSW - Business School",
-      "location": "Sydney, NSW (Eora Country)",
-      "position": "Academic Tutor",
-      "startDate": "2021-08-01",
-      "endDate": "2022-05-01",
-      "summary": "",
-      "highlights": [
-        "[COMM1190](https://www.business.unsw.edu.au/degrees-courses/course-outlines/COMM1190): Data, Insights and Decisions"
-      ]
-    },
-    {
-      "company": "University of Sydney - School of Computer Science + Elec. Eng.",
-      "location": "Sydney, NSW (Eora Country)",
+      "company": "University of Sydney and UNSW Business School",
       "position": "Academic Tutor",
       "startDate": "2018-08-01",
-      "endDate": "2021-12-01",
-      "summary": "",
+      "endDate": "2022-05-01",
+      "summary": "Led weekly labs and tutorials, guided students through practical work and marked assignments and exams.",
       "highlights": [
-        "[COMP2017](https://www.sydney.edu.au/units/COMP2017): Systems Programming, in C within *NIX, concurrency, data structures, memory safety.",
-        "[COMP2123](https://www.sydney.edu.au/units/COMP2123): Data Structure + Algos.",
-        "[INFO1110](https://www.sydney.edu.au/units/INFO1110): Intro to programming, OOP, specification breakdown, testcase design",
-        "[ELEC3607](https://www.sydney.edu.au/units/ELEC3607): Embedded Systems in C++ - Registry manipulation of ARM Cortex M3, ASM, debugging embedded"
+        "**USYD** · [COMP2017](https://www.sydney.edu.au/units/COMP2017) Systems Programming · [COMP2123](https://www.sydney.edu.au/units/COMP2123) Data Structures and Algorithms\\\n[ELEC3607](https://www.sydney.edu.au/units/ELEC3607) Embedded Systems · [INFO1110](https://www.sydney.edu.au/units/INFO1110) Introduction to Programming",
+        "**UNSW** · [COMM1190](https://www.handbook.unsw.edu.au/undergraduate/courses/2022/COMM1190) Data, Insights and Decisions"
       ]
     }
   ],
@@ -205,7 +191,8 @@
         "pipelining",
         "disocverability",
         "infrastructure"
-      ]
+      ],
+      "hide": true
     },
     {
       "name": "cronnit.com",
@@ -224,7 +211,8 @@
         "Model View Template",
         "frontend",
         "responsive design"
-      ]
+      ],
+      "hide": true
     },
     {
       "name": "Various FOSS Contributions",
@@ -246,7 +234,8 @@
         "R",
         "js",
         "html"
-      ]
+      ],
+      "hide": true
     }
   ],
   "education": [
@@ -264,7 +253,8 @@
       "studyType": "Dual Bachelors",
       "startDate": "2016-03-01",
       "endDate": "2016-11-01",
-      "gpa": "7.0 / 7.0 (HD)"
+      "gpa": "7.0 / 7.0 (HD)",
+      "summary": "- Engineers Australia First Year Student Award for the highest aggregate grade in the first-year engineering cohort."
     }
   ],
   "awards": [
@@ -284,110 +274,53 @@
   ],
   "skills": [
     {
-      "name": "Webdev",
+      "name": "Frontend",
       "level": "",
       "keywords": [
-        "HTML",
-        "CSS",
-        "javascript",
         "TypeScript",
+        "JavaScript",
         "React",
-        "React Query",
-        "Vue.js",
-        "GraphQL",
-        "Apollo GraphQL",
-        "OpenAPI",
-        "Cube.js",
-        "Docs-as-code",
-        "webpack",
-        "bootstrap",
-        "PHP/Symfony",
-        "ORM"
+        "TanStack Query (React Query)",
+        "HTML",
+        "CSS"
       ]
     },
     {
-      "name": "Mobile",
+      "name": "Backend and data",
       "level": "",
       "keywords": [
-        "Flutter",
-        "Dart",
-        "Swift",
-        "Objective-C"
-      ]
-    },
-    {
-      "name": "Backend / Native",
-      "level": "",
-      "keywords": [
-        ".NET",
-        "C#",
-        "C",
-        "C++",
-        "Qt",
-        "python",
-        "R",
-        "java",
+        "Node.js",
         "Kotlin",
         "Spring Boot",
-        "jOOQ",
+        "GraphQL",
+        "OpenAPI",
         "PostgreSQL",
-        "Go",
-        "Rust",
-        "Groovy",
-        "Node.js",
-        "GraphQL APIs",
-        "NoSQL"
+        "NoSQL",
+        "R"
       ]
     },
     {
-      "name": "Tooling",
+      "name": "DevOps and testing",
       "level": "",
       "keywords": [
-        "git",
-        "*nix environments",
-        "ssh/Remote Only",
-        "HPC",
-        "Shell Scripting",
         "AWS",
-        "AWS SES",
         "Docker",
         "Kubernetes",
-        "Infrastructure as Code",
         "OpenTofu",
-        "PostHog",
-        "CI/CD",
-        "OpenAPI",
-        "Docs-as-code",
-        "Cube.js",
-        "VS Code extension development",
-        "vagrant",
-        "Building/Debugging in Constrained Envs"
+        "GitHub Actions",
+        "Playwright",
+        "Splunk",
+        "PostHog"
       ]
     },
     {
-      "name": "Application Security (AppSec)",
+      "name": "Application security",
       "level": "",
       "keywords": [
-        "Application security",
-        "Secure SDLC",
-        "Threat modeling",
-        "Secure code review",
         "Static analysis",
         "Taint analysis",
-        "Developer education",
         "Vulnerability triage",
-        "Remediation guidance",
-        "CI/CD security gates",
-        "Dependency & secrets scanning",
-        "Groovy (target)",
-        "Rust (target)",
-        "Objective-C (target)",
-        "Dart (target)",
-        "Java (target)",
-        "Go (target)",
-        "Python (target)",
-        "Swift (target)",
-        "C++ (target)"
+        "Secure code review"
       ]
     }
   ],
