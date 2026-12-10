@@ -68,6 +68,7 @@ code { font-family: inherit; font-size: inherit; }
     <p class="metadata">Jan 2026 - Present | Sydney, NSW</p>
     <p>Build <a href="https://plexus.net/">Plexus</a> with React, TypeScript, Kotlin and Spring Boot. The platform manages tens of thousands of IoT devices and processes over a million messages a day.</p>
     <ul><li><p>Built a React interface for editing settings, alerts and sensor reporting rules across thousands of devices at once. Operators could see where settings differed and apply only the fields they changed.</p></li>
+<li><p>Built a Spring Boot batch API for fleet-wide alert updates. Moved alert evaluation to a background worker so operators could save new thresholds without waiting for every sensor to be checked.</p></li>
 <li><p>Profiled and optimised React rendering and query processing, cutting browser freezes from about 14 seconds to under a second when selecting 1,500 devices.</p></li>
 <li><p>Improved perceived responsiveness with progressive rendering, skeleton loading and optimistic updates, giving operators immediate feedback while data loaded and changes were saved.</p></li>
 <li><p>Implemented app-wide per-resource caching with TanStack Query and DataLoader-style batching.</p></li>
@@ -75,7 +76,7 @@ code { font-family: inherit; font-size: inherit; }
 <li><p>Led the Node2Shell and eMudhra remediations across development, staging and production, deploying Node.js runtime and TLS certificate updates with zero downtime.</p></li>
 <li><p>Diagnosed production faults using Splunk and PostHog. Coordinated rollbacks and recovery checks.</p></li>
 <li><p>Automated AWS provisioning for development environments across multiple applications using Terraform.</p></li></ul>
-    <p class="technologies"><strong>Technologies:</strong> React, TypeScript, Kotlin, Spring Boot, jOOQ, PostgreSQL, AWS, OpenTofu, CI/CD, PostHog, Splunk, IoT</p>
+    <p class="technologies"><strong>Technologies:</strong> React, TypeScript, Kotlin, Spring Boot, jOOQ, PostgreSQL, AWS, OpenTofu, CI/CD, PostHog, Splunk</p>
   </article>
 <article>
     <h3>Software Engineer</h3>
