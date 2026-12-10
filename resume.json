@@ -49,6 +49,7 @@
       "summary": "Build [Plexus](https://plexus.net/) with React, TypeScript, Kotlin and Spring Boot. The platform manages tens of thousands of IoT devices and processes over a million messages a day.",
       "highlights": [
         "Built a React interface for editing settings, alerts and sensor reporting rules across thousands of devices at once. Operators could see where settings differed and apply only the fields they changed.",
+        "Built a Spring Boot batch API for fleet-wide alert updates. Moved alert evaluation to a background worker so operators could save new thresholds without waiting for every sensor to be checked.",
         "Profiled and optimised React rendering and query processing, cutting browser freezes from about 14 seconds to under a second when selecting 1,500 devices.",
         "Improved perceived responsiveness with progressive rendering, skeleton loading and optimistic updates, giving operators immediate feedback while data loaded and changes were saved.",
         "Implemented app-wide per-resource caching with TanStack Query and DataLoader-style batching.",
@@ -68,8 +69,7 @@
         "OpenTofu",
         "CI/CD",
         "PostHog",
-        "Splunk",
-        "IoT"
+        "Splunk"
       ]
     },
     {
