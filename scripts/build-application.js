@@ -62,12 +62,9 @@ function section(title, items) {
   return items.length ? `<section><h2>${escape(title)}</h2>\n${items.join('\n')}</section>` : '';
 }
 
-const work = visible('work').sort((a, b) =>
-  (b.endDate || '9999').localeCompare(a.endDate || '9999') || b.startDate.localeCompare(a.startDate));
-
 const sections = [
   section('Summary', [prose(basics.summary)].filter(Boolean)),
-  section('Work Experience', work.map(item => `<article>
+  section('Work Experience', visible('work').map(item => `<article>
     <h3>${escape(item.position)}</h3>
     <p class="organisation">${escape(item.company)}</p>
     ${metadata([period(item), item.location])}
